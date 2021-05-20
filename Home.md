@@ -1,0 +1,1 @@
+The documentation can be found here: https://basicx-strgv.github.io/BasicxLogger/
